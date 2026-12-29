@@ -1,0 +1,42 @@
+# Conseil municipal élu le 15 mars 2026 (onze conseillers).
+# Source : Répertoire national des élus (ministère de l'Intérieur), version du 20 novembre 2026.
+# Le répertoire donne les noms en majuscules, sans accents : orthographe à confirmer avec la mairie
+# (par exemple « Pelissier » ou « Pélissier »).
+
+election: "15 mars 2026"
+
+maire:
+  nom: "Jean Rongier"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Josette Leymarie"
+    fonction: "1re adjointe"
+  - nom: "Laurent Pelissier"
+    fonction: "2e adjoint"
+
+# Ordre alphabétique
+conseillers:
+  - "Frédéric Boutevin"
+  - "Géraud Delorme"
+  - "Lisiane Garcia"
+  - "Amélie Gervasoni"
+  - "Julie Granet"
+  - "Marc Levet"
+  - "Guy Maury"
+  - "Monique Pignol"
+
+# Délégué de la commune au conseil communautaire de Hautes Terres Communauté
+# (Répertoire national des élus, conseillers communautaires)
+conseiller_communautaire: "Jean Rongier"
+
+# Les séances du conseil municipal (la plus récente en haut), à partir des avis de la mairie.
+# Aucune séance n'a encore été annoncée : la liste est vide ([]).
+#
+# Modèle (remplacer la ligne [] par une ou plusieurs séances) :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances: []

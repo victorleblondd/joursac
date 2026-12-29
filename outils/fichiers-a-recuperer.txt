@@ -1,0 +1,50 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo.
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos (Wikimedia Commons) -----
+
+# Accueil : la tour de Mardogne, vue générale (Olivier1105, CC BY-SA 3.0)
+https://upload.wikimedia.org/wikipedia/commons/d/dd/Ch%C3%A2teau_de_Mardogne_vue_g%C3%A9n%C3%A9rale.JPG  assets/images/tour-de-mardogne.jpg  1600
+
+# Accueil : la mairie (Pymouss, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/0/0b/Joursac_-_mairie_20200809.jpg  assets/images/mairie-de-joursac.jpg  1600
+
+# Accueil et page Découvrir : le dolmen de Recoules (Olivier1105, CC BY-SA 3.0)
+https://upload.wikimedia.org/wikipedia/commons/b/b5/Dolmen_de_Recoules.JPG  assets/images/dolmen-de-recoules.jpg  1600
+https://upload.wikimedia.org/wikipedia/commons/b/b5/Dolmen_de_Recoules.JPG  assets/images/dolmen-de-recoules-800.jpg  800
+
+# Page Découvrir : la tour de Mardogne, vue rapprochée (Olivier1105, CC BY-SA 3.0)
+https://upload.wikimedia.org/wikipedia/commons/c/c9/Ch%C3%A2teau_de_Mardogne_vue_rapproch%C3%A9e.JPG  assets/images/tour-de-mardogne-vue-rapprochee.jpg  800
+
+# Page Découvrir : l'église Saint-Étienne (Olivier1105, CC BY-SA 3.0), recadrée à gauche
+https://upload.wikimedia.org/wikipedia/commons/9/98/Joursac_Fa%C3%A7ade_de_l%27%C3%A9glise_Saint-Etienne.JPG  assets/images/eglise-saint-etienne.jpg  800  0  10
+
+# ----- Avis de la mairie (Infos & Alertes) -----
+
+# 18 décembre 2026 : urbanisme, dossiers en ligne
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/19136728166b24f946686329.23725310-1797585222.pdf  documents/infos-alertes/2026-12-18-urbanisme-dossiers-en-ligne.pdf
+
+# 18 décembre 2026 : bus Cyber Cantal, permanences de janvier à juin 2027
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/2027123366b24f826586fb6.68533569-1797584934.pdf  documents/infos-alertes/2026-12-18-cyber-cantal-janvier-juin-2027.pdf
+
+# 4 décembre 2026 : plan de financement de la restauration de l'église de Recoules
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/18434170676b1274294ea493.97922236-1796371497.pdf  documents/infos-alertes/2026-12-04-financement-eglise-de-recoules.pdf
+
+# 30 octobre 2026 : analyse d'eau à Elgines
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1267481176ae43917443694.50265580-1793341719.pdf  documents/infos-alertes/2026-10-30-analyse-eau-elgines.pdf
+
+# 6 octobre 2026 : dégrèvement de taxe foncière
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1056535796ac4a1497e0bf6.12342734-1791271241.pdf  documents/infos-alertes/2026-10-06-degrevement-taxe-fonciere.pdf
+
+# ----- Affichage légal -----
+
+# 18 décembre 2026 : arrêté préfectoral sur les prospections botaniques
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/199283066b24cf3c62c545.81358029-1797574460.pdf  documents/affichage-legal/2026-12-18-arrete-prospections-botaniques.pdf

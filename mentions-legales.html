@@ -1,0 +1,66 @@
+---
+title: "Mentions légales"
+permalink: /mentions-legales/
+description: "Mentions légales, sources, crédits, données personnelles et accessibilité du site de la commune de Joursac."
+---
+{%- assign m = site.data.mairie -%}
+<div class="texte-legal">
+  <section class="bloc" aria-labelledby="titre-editeur">
+    <h2 id="titre-editeur">Éditeur du site</h2>
+    {%- if site.proposition %}
+    <p>Ce site est une <strong>proposition de site internet</strong> pour la commune de Joursac, présentée à la mairie. Il n'est pas, à ce stade, le site officiel de la commune.</p>
+    <p>Auteur de la proposition et directeur de la publication&nbsp;: Victor Leblond.</p>
+    <p>Pour toute démarche, adressez-vous à la mairie de Joursac&nbsp;: {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }} · téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    {%- else %}
+    <p>Commune de Joursac<br>{{ m.nom }}, {{ m.adresse_ligne1 }}, {{ m.adresse_ligne2 }}<br>Téléphone&nbsp;: <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> · Courriel&nbsp;: <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+    <p>Directeur de la publication&nbsp;: Victor Leblond.</p>
+    {%- endif %}
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-hebergement">
+    <h2 id="titre-hebergement">Hébergement</h2>
+    <p>GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA&nbsp;94107, États-Unis.</p>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-sources">
+    <h2 id="titre-sources">Sources des contenus</h2>
+    <ul>
+      <li>Les informations publiées par la mairie de Joursac, pour les avis, l'affichage légal, les coordonnées et les horaires (relevées le 29&nbsp;décembre&nbsp;2026)&nbsp;; l'annuaire de l'administration Service-Public (fiche modifiée le 26&nbsp;octobre&nbsp;2026), pour les coordonnées et les horaires.</li>
+      <li>Le Répertoire national des élus (ministère de l'Intérieur, version du 20&nbsp;novembre&nbsp;2026), pour le conseil municipal et le conseil communautaire&nbsp;; la base nationale des intercommunalités (Banatic), pour les groupements dont la commune est membre.</li>
+      <li>L'Insee, pour la population (165&nbsp;habitants, population municipale 2025) et, avec le répertoire Sirene, pour les associations&nbsp;; l'API Découpage administratif (geo.api.gouv.fr), pour la superficie et les communes voisines&nbsp;; l'IGN, pour l'altitude du bourg&nbsp;; OpenStreetMap, pour les hameaux&nbsp;; Wikipédia, pour les altitudes extrêmes et le nom occitan.</li>
+      <li>La base Mérimée du ministère de la Culture, pour les quatre monuments historiques (notices <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00093521" rel="noopener">PA00093521</a>, <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00093522" rel="noopener">PA00093522</a>, <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00093523" rel="noopener">PA00093523</a> et <a href="https://www.pop.culture.gouv.fr/notice/merimee/PA00093763" rel="noopener">PA00093763</a>)&nbsp;; la Fondation du patrimoine, pour l'église de Recoules et sa restauration.</li>
+      <li>Déribier du Châtelet, <cite>Dictionnaire statistique du département du Cantal</cite>, 1824, p.&nbsp;133-134&nbsp;; Émile Amé, <cite>Dictionnaire topographique du département du Cantal</cite>, 1897, p.&nbsp;259, pour l'histoire de la commune.</li>
+      <li>Pierre Marty, «&nbsp;Flore miocène de Joursac (Cantal)&nbsp;», <cite>Revue de la Haute-Auvergne</cite>, 1903, et les musées d'Aurillac, pour les fossiles.</li>
+      <li>L'office de tourisme Hautes Terres Tourisme, pour la présentation du village, la boucle de la tour de Mardogne, La Barajade, le GAEC Chèvrerie Maury et ses bureaux&nbsp;; le site de la Fromagerie de la Brugerve, pour cette fromagerie.</li>
+      <li>Hautes Terres Communauté, pour les déchets, les déchetteries, l'urbanisme et le transport à la demande&nbsp;; France Services&nbsp;; Santé.fr, pour la pharmacie&nbsp;; l'annuaire de l'éducation, pour l'école et le collège&nbsp;; la Région Auvergne-Rhône-Alpes, pour les trains et les cars&nbsp;; VigiEau, le site de l'État, pour les restrictions liées à la sécheresse (consulté le 29&nbsp;décembre&nbsp;2026).</li>
+    </ul>
+  </section>
+
+  <section class="bloc" aria-labelledby="titre-credits">
+    <h2 id="titre-credits">Crédits</h2>
+    <p>Photographies de la tour de Mardogne&nbsp;: <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Mardogne_vue_g%C3%A9n%C3%A9rale.JPG" rel="noopener">vue générale</a> (accueil) et <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Mardogne_vue_rapproch%C3%A9e.JPG" rel="noopener">vue rapprochée</a> (page Découvrir), par Olivier1105, Wikimedia Commons, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, images réduites.</p>
+    <p>Photographie de la mairie (accueil)&nbsp;: Pymouss, <a href="https://commons.wikimedia.org/wiki/File:Joursac_-_mairie_20200809.jpg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener">CC BY-SA 4.0</a>, image réduite.</p>
+    <p>Photographie du dolmen de Recoules (accueil et page Découvrir)&nbsp;: Olivier1105, <a href="https://commons.wikimedia.org/wiki/File:Dolmen_de_Recoules.JPG" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image réduite.</p>
+    <p>Photographie de l'église Saint-Étienne (page Découvrir)&nbsp;: Olivier1105, <a href="https://commons.wikimedia.org/wiki/File:Joursac_Fa%C3%A7ade_de_l%27%C3%A9glise_Saint-Etienne.JPG" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image recadrée et réduite.</p>
+    <p>Blason du Cantal&nbsp;: dessin de Gretaz et contributeurs, <a href="https://commons.wikimedia.org/wiki/File:Blason_d%C3%A9partement_fr_Cantal.svg" rel="noopener">Wikimedia Commons</a>, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr" rel="noopener">CC BY-SA 3.0</a>, image adaptée.</p>
+  </section>
+
+  <section class="bloc" id="donnees" aria-labelledby="titre-donnees">
+    <h2 id="titre-donnees">Données personnelles</h2>
+    <p>Ce site ne comporte ni formulaire, ni cookie, ni outil de mesure d'audience. L'hébergeur peut enregistrer des données techniques de connexion, comme l'adresse IP, pour assurer la sécurité du service.</p>
+    <p>Pour toute question, contactez la mairie.</p>
+  </section>
+
+  <section class="bloc" id="accessibilite" aria-labelledby="titre-accessibilite">
+    <h2 id="titre-accessibilite">Accessibilité</h2>
+    {%- if site.proposition %}
+    <p>Une fois adopté par la commune, ce site devra être rendu accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- else %}
+    <p>La commune de Joursac s'engage à rendre son site accessible, conformément à l'article&nbsp;47 de la loi n°&nbsp;2005-102 du 11&nbsp;février&nbsp;2005.</p>
+    {%- endif %}
+    <p><strong>État de conformité&nbsp;: non conforme.</strong> Aucun audit de conformité au référentiel général d'amélioration de l'accessibilité (RGAA) n'a encore été réalisé.</p>
+    <p>Les avis et les documents publiés en PDF sont aussi donnés en texte, sur les pages <a href="{{ '/infos-alertes/' | relative_url }}">Infos &amp; Alertes</a> et <a href="{{ '/affichage-legal/' | relative_url }}">Affichage légal</a>.</p>
+    <p>Si vous n'arrivez pas à accéder à un contenu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>&nbsp;: il vous sera transmis sous une autre forme.</p>
+    <p>Si vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le <a href="https://www.defenseurdesdroits.fr" rel="noopener">Défenseur des droits</a>.</p>
+  </section>
+</div>

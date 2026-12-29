@@ -1,0 +1,32 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+# Sources : annuaire de l'administration Service-Public (fiche « Mairie - Joursac », modifiée
+# le 26 octobre 2026) et fiche « Infos pratiques » publiée par la mairie : mêmes coordonnées, mêmes horaires.
+# La base nationale des intercommunalités (Banatic) donne une adresse plus précise,
+# « 10 rue des Chaumettes » : à confirmer avec la mairie.
+
+nom: "Mairie de Joursac"
+adresse_ligne1: "Le Bourg"
+adresse_ligne2: "15170 Joursac"
+telephone: "04 71 20 52 47"
+telephone_lien: "+33471205247"
+email: "mairie.joursac@wanadoo.fr"
+
+# Horaires d'ouverture du secrétariat de mairie
+horaires_court: "le mardi et le vendredi, de 8 h à 12 h"
+horaires_note: "Fermée le lundi, le mercredi, le jeudi, le samedi et le dimanche."
+horaires:
+  - jour: Lundi
+    ferme: true
+  - jour: Mardi
+    matin: "8 h – 12 h"
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    ferme: true
+  - jour: Vendredi
+    matin: "8 h – 12 h"
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

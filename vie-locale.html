@@ -1,0 +1,92 @@
+---
+title: "Vie locale"
+permalink: /vie-locale/
+chapo: "Les rendez-vous, les associations, les producteurs de la commune et les services les plus proches."
+description: "Vie locale à Joursac : les prochains rendez-vous, le comité des fêtes, Les Amis de l'église de Recoules, les fromages de chèvre d'Elgines et de La Brugère, et les services de Neussargues."
+---
+{%- assign m = site.data.mairie -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#agenda">Rendez-vous</a></li>
+    <li><a href="#associations">Associations</a></li>
+    <li><a href="#producteurs">Producteurs</a></li>
+    <li><a href="#commerces">Commerces et services</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="agenda" aria-labelledby="titre-agenda">
+  <h2 id="titre-agenda" class="titre-decore">Les prochains rendez-vous</h2>
+  <p class="bloc-intro">Les rendez-vous de la commune et des associations. Vous organisez un événement à Joursac&nbsp;? Faites-le savoir à la mairie.</p>
+  {% include agenda.html %}
+</section>
+
+<section class="bloc" id="associations" aria-labelledby="titre-associations">
+  <h2 id="titre-associations" class="titre-decore">Les associations</h2>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>Le comité des fêtes</h3>
+      <p>Il organise les fêtes de la commune.</p>
+    </div>
+    <div class="panneau">
+      <h3>Les Amis de l'église de Recoules</h3>
+      <p>Depuis 1986, l'association fait vivre l'église du village de Recoules&nbsp;: visites, concerts, conférences, illuminations aux chandelles.</p>
+      <p><a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}#recoules">L'église de Recoules{% include icone.html nom="fleche" %}</a></p>
+      <p><a class="lien-fleche" href="https://www.facebook.com/amisegliserecoules/" rel="noopener">La page Facebook de l'association{% include icone.html nom="externe" %}</a></p>
+    </div>
+    <div class="panneau">
+      <h3>Les Chaumettes en fête</h3>
+      <p>Une association de la commune, créée en 2007.</p>
+    </div>
+    <div class="panneau">
+      <h3>L'association communale de chasse agréée</h3>
+      <p>Elle organise la chasse sur le territoire de la commune.</p>
+    </div>
+  </div>
+  <div class="panneau panneau--info bloc-suite">
+    <h3>Contacter une association</h3>
+    <p>Les associations sont joignables par l'intermédiaire de la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>. Les associations qui souhaitent présenter leurs activités et leurs rendez-vous sur ce site peuvent s'adresser à la mairie.</p>
+  </div>
+</section>
+
+<section class="bloc" id="producteurs" aria-labelledby="titre-producteurs">
+  <h2 id="titre-producteurs" class="titre-decore">Les producteurs</h2>
+  <p class="bloc-intro">Deux chèvreries de la commune fabriquent leurs fromages.</p>
+  <div class="grille-2">
+    <div class="panneau">
+      <p class="surtitre">Elgines</p>
+      <h3>GAEC Chèvrerie Maury</h3>
+      <p>Installée depuis 1989, la chèvrerie propose des fromages de chèvre fermiers au lait cru, des terrines et des savons. Vente à la ferme de février à la mi-décembre, sur rendez-vous.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33680592298">06 80 59 22 98</a></p>
+      </div>
+      <p><a class="lien-fleche" href="https://www.hautesterrestourisme.fr/fr/fiche/degustation/gaec-chevrerie-maury-joursac_TFO5954214/" rel="noopener">La chèvrerie sur le site de l'office de tourisme{% include icone.html nom="externe" %}</a></p>
+    </div>
+    <div class="panneau">
+      <p class="surtitre">La Brugère</p>
+      <h3>Fromagerie de la Brugerve</h3>
+      <p>Un élevage de 75&nbsp;chèvres et ses fromages&nbsp;: cabécous, briques, bouchons apéritifs et «&nbsp;la Brugère&nbsp;». La fromagerie a reçu une médaille d'or au concours Fromagora de Rocamadour, en 2022.</p>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33781741136">07 81 74 11 36</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:contact@fromageriedelabrugerve.fr">contact@<wbr>fromageriedelabrugerve.fr</a></p>
+      </div>
+      <p><a class="lien-fleche" href="https://www.fromageriedelabrugerve.fr" rel="noopener">Le site de la fromagerie{% include icone.html nom="externe" %}</a></p>
+    </div>
+  </div>
+  <p class="note bloc-suite">Appelez avant de vous déplacer. Liste indicative, d'après l'office de tourisme et le site de la fromagerie.</p>
+</section>
+
+<section class="bloc" id="commerces" aria-labelledby="titre-commerces">
+  <h2 id="titre-commerces" class="titre-decore">Commerces et services</h2>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>À Neussargues, la commune voisine</h3>
+      <p>Pharmacie, France Services, gendarmerie, école, gare et déchetterie se trouvent à Neussargues-Moissac.</p>
+      <p><a class="lien-fleche" href="{{ '/vie-pratique/' | relative_url }}">Vie pratique{% include icone.html nom="fleche" %}</a></p>
+      <p><a class="lien-fleche" href="{{ '/mairie/' | relative_url }}#france-services">France Services{% include icone.html nom="fleche" %}</a></p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Vous avez une activité à Joursac&nbsp;?</h3>
+      <p>Vente à la ferme, artisanat, hébergement&nbsp;: vous souhaitez figurer sur ce site&nbsp;? Contactez la mairie.</p>
+    </div>
+  </div>
+</section>

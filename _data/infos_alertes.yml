@@ -1,0 +1,295 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux, vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+# =====================================================================
+
+- date: "2026-12-18"
+  type: info
+  theme: vie
+  titre: "Urbanisme : déposez votre dossier en ligne"
+  resume: "Permis de construire, déclaration préalable, certificat d'urbanisme : les demandes se font aussi en ligne, sur le guichet numérique de Hautes Terres Communauté."
+  pdf: "2026-12-18-urbanisme-dossiers-en-ligne.pdf"
+  lien: "/mairie/#urbanisme"
+  lien_texte: "Les démarches d'urbanisme"
+  texte: |
+    <p><strong>Déposez, suivez, construisez&nbsp;! 100&nbsp;% en ligne.</strong></p>
+    <p>Votre dossier d'urbanisme&nbsp;? Déposez-le en ligne&nbsp;! Permis de construire, déclaration préalable, certificat d'urbanisme&nbsp;: dans les 39&nbsp;communes de Hautes Terres Communauté, les demandes d'autorisation d'urbanisme se font aussi via un guichet numérique.</p>
+    <ul>
+      <li>Connectez-vous avec FranceConnect ou un compte personnel.</li>
+      <li>Déposez depuis chez vous, à toute heure.</li>
+      <li>Suivez votre dossier depuis votre compte.</li>
+    </ul>
+    <p>Rendez-vous sur <a href="https://www.hautesterres.fr/urbanisme" rel="noopener">hautesterres.fr/urbanisme</a>.</p>
+    <p><strong>Un doute sur vos démarches&nbsp;?</strong> Participez aux permanences urbanisme tous les mercredis de 9&nbsp;h à 12&nbsp;h à la Maison France Services à Murat, sur rendez-vous au <a href="tel:+33607885940">06&nbsp;07&nbsp;88&nbsp;59&nbsp;40</a> ou <a href="tel:+33686041693">06&nbsp;86&nbsp;04&nbsp;16&nbsp;93</a>.</p>
+
+- date: "2026-12-18"
+  type: info
+  theme: vie
+  titre: "Cyber Cantal : les permanences France Services de janvier à juin 2027"
+  resume: "Le bus du Conseil départemental vous aide dans vos démarches administratives et sur internet. Il s'arrête régulièrement à Dienne et à Saint-Poncy."
+  pdf: "2026-12-18-cyber-cantal-janvier-juin-2027.pdf"
+  lien: "/mairie/#france-services"
+  lien_texte: "France Services près de Joursac"
+  texte: |
+    <p><strong>Cyber Cantal, le bus du Conseil départemental</strong> – Permanences France Services, janvier – juin&nbsp;2027.</p>
+    <p><strong>Dienne</strong>, devant la mairie, de 10&nbsp;h à 12&nbsp;h&nbsp;30 et de 13&nbsp;h&nbsp;30 à 16&nbsp;h&nbsp;: 12&nbsp;janvier, 9&nbsp;février, 9&nbsp;mars, 6&nbsp;avril, 4&nbsp;mai, 1<sup>er</sup>&nbsp;juin et 29&nbsp;juin&nbsp;2027.</p>
+    <p><strong>Saint-Poncy</strong>, près de la mairie, de 10&nbsp;h à 12&nbsp;h&nbsp;30 et de 13&nbsp;h&nbsp;30 à 16&nbsp;h&nbsp;: 26&nbsp;janvier, 23&nbsp;février, 23&nbsp;mars, 20&nbsp;avril, 18&nbsp;mai et 15&nbsp;juin&nbsp;2027.</p>
+    <p>Accompagnement dans les démarches administratives, aide informatique&nbsp;:</p>
+    <ul>
+      <li>faire un changement d'adresse&nbsp;;</li>
+      <li>faire une demande de carte grise&nbsp;;</li>
+      <li>déclarer la vente de mon véhicule&nbsp;;</li>
+      <li>obtenir une attestation CAF&nbsp;;</li>
+      <li>déclarer mes impôts en ligne, payer mes impôts en ligne&nbsp;;</li>
+      <li>faire une demande Ma Prime Rénov'&nbsp;;</li>
+      <li>signaler une fraude à la carte bancaire&nbsp;;</li>
+      <li>faire une pré-demande de titre d'identité&nbsp;;</li>
+      <li>bénéficier d'une aide informatique&nbsp;;</li>
+      <li>faire une demande d'aide sociale.</li>
+    </ul>
+    <p>Renseignez-vous&nbsp;: <a href="tel:+33471465981">04&nbsp;71&nbsp;46&nbsp;59&nbsp;81</a>.</p>
+    <p><strong>Vos points France Services dans Hautes Terres Communauté</strong>&nbsp;: Murat, <a href="tel:+33471202888">04&nbsp;71&nbsp;20&nbsp;28&nbsp;88</a>&nbsp;; Neussargues, <a href="tel:+33471231362">04&nbsp;71&nbsp;23&nbsp;13&nbsp;62</a>&nbsp;; Massiac, <a href="tel:+33471230776">04&nbsp;71&nbsp;23&nbsp;07&nbsp;76</a>&nbsp;; Allanche, <a href="tel:+33471204843">04&nbsp;71&nbsp;20&nbsp;48&nbsp;43</a>.</p>
+
+- date: "2026-12-18"
+  type: info
+  theme: vie
+  titre: "Animations de Noël dans les Hautes Terres"
+  resume: "Semaine givrée à Massiac jusqu'au 31 décembre, spectacle, marché et concert : les temps forts de Noël autour de Joursac."
+  texte: |
+    <p>Les temps forts en attendant le Père Noël.</p>
+    <ul>
+      <li><strong>Semaine givrée à Massiac, jusqu'au 31&nbsp;décembre</strong>&nbsp;: patinoire, conférence, spectacle, cinéma, jeux de société, déambulation en musique avec le Père Noël… Renseignements&nbsp;: <a href="tel:+33471230261">04&nbsp;71&nbsp;23&nbsp;02&nbsp;61</a>.</li>
+      <li><strong>Spectacle de Noël à Allanche</strong>&nbsp;: samedi 19&nbsp;décembre.</li>
+      <li><strong>Marché de Noël à Murat</strong>&nbsp;: dimanche 20&nbsp;décembre.</li>
+      <li><strong>Animations de Noël à Vernols</strong>&nbsp;: dimanche 20&nbsp;décembre, avec messe, vin chaud, tombola et spectacle en occitan.</li>
+      <li><strong>Concert de la neige pour Noël à Massiac</strong>&nbsp;: mardi 22&nbsp;décembre.</li>
+      <li><strong>La magie de Noël au Lioran</strong>&nbsp;: jeudi 24&nbsp;décembre, avec descente aux flambeaux (selon l'enneigement), feu d'artifice, câlins avec Moufly, arrivée du Père Noël et set DJ au pied des pistes.</li>
+    </ul>
+    <p>Tous les rendez-vous du territoire sont sur le site de l'office de tourisme, <a href="https://www.hautesterrestourisme.fr/" rel="noopener">hautesterrestourisme.fr</a>.</p>
+
+- date: "2026-12-18"
+  type: info
+  theme: vie
+  titre: "Conservatoire botanique : des relevés sur les terrains privés non clos"
+  resume: "Un arrêté préfectoral autorise le personnel du Conservatoire botanique national du Massif central à entrer sur les propriétés privées non closes pour ses inventaires, jusqu'au 18 décembre 2035."
+  lien: "/affichage-legal/"
+  lien_texte: "L'arrêté préfectoral, dans l'affichage légal"
+  texte: |
+    <p>Cette année, le Conservatoire botanique national du Massif central intervient sur la commune. Un arrêté préfectoral du 20&nbsp;octobre&nbsp;2026 l'autorise à effectuer des prospections sur des terrains privés non clos.</p>
+    <p><strong>Ce que prévoit l'arrêté</strong></p>
+    <ul>
+      <li>Les terrains physiquement clos, les bâtiments et leurs abords privatifs ne sont pas concernés.</li>
+      <li>Chaque agent porte sur lui une copie de l'arrêté et un ordre de mission à son nom, à présenter à toute demande.</li>
+      <li>Les propriétaires ou les exploitants concernés sont informés avant les prospections.</li>
+      <li>Les agents respectent les biens et les propriétés traversés&nbsp;; d'éventuels dommages seraient à la charge de l'administration.</li>
+      <li>Les propriétaires ne peuvent pas s'opposer au passage des agents.</li>
+    </ul>
+    <p><strong>Le Conservatoire botanique</strong></p>
+    <p>Créé en 1998, cet établissement public étudie la flore sauvage, les mousses, les champignons, les lichens, les algues et la végétation. Il intervient dans dix départements, dont le Cantal, et participe notamment à la carte nationale des habitats naturels et à l'observatoire des prairies naturelles. Plus d'informations sur <a href="https://www.cbnmc.fr" rel="noopener">cbnmc.fr</a>.</p>
+
+- date: "2026-12-18"
+  type: info
+  theme: vie
+  titre: "Aller et circuler à la station du Lioran sans sa voiture"
+  resume: "Navettes gratuites dans la station, train, ligne de car C01 et covoiturage : comment se déplacer au Lioran cet hiver."
+  texte: |
+    <p><strong>Dans la station&nbsp;: des navettes gratuites</strong></p>
+    <ul>
+      <li><strong>Navette intra-muros</strong>&nbsp;: Lioran village, Lioran gare, Font d'Alagnon, office de tourisme, parking P2. Du 19&nbsp;décembre&nbsp;2026 au 14&nbsp;mars&nbsp;2027, avec deux services horaires.</li>
+      <li><strong>Navette du Rocher du Cerf</strong>&nbsp;: office de tourisme, résidence Rocher du Cerf, Puy du Rocher, Liorana, parkings P4 et P5. Du samedi 26&nbsp;décembre&nbsp;2026 au samedi 2&nbsp;janvier&nbsp;2027 et du samedi 6&nbsp;février au samedi 6&nbsp;mars&nbsp;2027.</li>
+    </ul>
+    <p><strong>Rejoindre Le Lioran sans son véhicule</strong></p>
+    <ul>
+      <li><strong>En train</strong>&nbsp;: tout l'hiver, horaires variables, payant.</li>
+      <li><strong>Avec la ligne de car C01</strong>, «&nbsp;La Région vous transporte&nbsp;»&nbsp;: tout l'hiver, horaires variables, payant.</li>
+      <li><strong>Navette Le Lioran – Prat de Bouc</strong>, du samedi 6&nbsp;février au dimanche 7&nbsp;mars&nbsp;2027&nbsp;: arrêts à Lioran gare, Laveissière (Fraisse-Haut, camping, Fraisse-Bas), Murat (place du Balat), Albepierre-Bredons (bourg) et Prat de Bouc (Maison du Col). 2&nbsp;€ le trajet.</li>
+    </ul>
+    <p><strong>Covoiturage, tout l'hiver</strong>&nbsp;: vous avez des places libres dans votre voiture, ou vous cherchez un trajet au départ du Lioran&nbsp;? Déposez votre annonce au bureau de tourisme du Lioran.</p>
+    <p>En savoir plus&nbsp;: <a href="tel:+33471495008">04&nbsp;71&nbsp;49&nbsp;50&nbsp;08</a> ou <a href="mailto:contact@hautesterrestourisme.fr">contact@<wbr>hautesterrestourisme.fr</a>. Horaires des cars et des trains&nbsp;: <a href="https://www.laregionvoustransporte.fr" rel="noopener">laregionvoustransporte.fr</a>, ou 04&nbsp;8000&nbsp;7000.</p>
+
+- date: "2026-12-04"
+  type: info
+  theme: travaux
+  titre: "Église de Recoules : le plan de financement de la restauration"
+  resume: "153 717 € pour restaurer l'église de Recoules, avec l'État, la Région, le Département, la Fondation du patrimoine et la commune."
+  pdf: "2026-12-04-financement-eglise-de-recoules.pdf"
+  lien: "/decouvrir/#recoules"
+  lien_texte: "L'église de Recoules et sa restauration"
+  texte: |
+    <p><strong>Financement de l'opération de restauration de l'église de Recoules</strong></p>
+    <div class="tableau-defilant"><table>
+      <thead><tr><th scope="col">Financeur</th><th scope="col">Montant</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">État, au titre de la dotation d'équipement des territoires ruraux (DETR 2025)</th><td class="sans-retour">33&nbsp;237&nbsp;€</td></tr>
+        <tr><th scope="row">Région Auvergne-Rhône-Alpes (Bonus Ruralité)</th><td class="sans-retour">21&nbsp;000&nbsp;€</td></tr>
+        <tr><th scope="row">Département du Cantal (Fonds Cantal Solidaire 2024)</th><td class="sans-retour">10&nbsp;000&nbsp;€</td></tr>
+        <tr><th scope="row">Fondation du patrimoine (souscription et prix)</th><td class="sans-retour">50&nbsp;000&nbsp;€</td></tr>
+        <tr><th scope="row">Commune (autofinancement, fonds propres)</th><td class="sans-retour">39&nbsp;480&nbsp;€</td></tr>
+        <tr><th scope="row">Total du projet</th><td class="sans-retour"><strong>153&nbsp;717&nbsp;€</strong></td></tr>
+      </tbody>
+    </table></div>
+
+- date: "2026-12-01"
+  type: info
+  theme: vie
+  titre: "Fablab : le programme de décembre"
+  resume: "Agenda 2027, cadeaux de Noël, tricoteuse, couture : les ateliers du Fablab de Murat. Il est fermé du 21 décembre au 5 janvier."
+  texte: |
+    <p>Le Fablab est fermé le jeudi 17&nbsp;décembre, puis du 21&nbsp;décembre au 5&nbsp;janvier. Il est ouvert les samedis 5 et 19&nbsp;décembre.</p>
+    <ul>
+      <li><strong>Création d'agenda 2027</strong> (gratuit)&nbsp;: réalisez un agenda personnalisé pour bien organiser vos activités en 2027. Mercredi 2&nbsp;décembre, 14&nbsp;h – 16&nbsp;h.</li>
+      <li><strong>Fabrication de cadeaux de Noël</strong> (gratuit)&nbsp;: vous avez une idée, mais vous ne savez pas comment vous y prendre&nbsp;? Le Fablab vous accompagne. Jeudi 3&nbsp;décembre et mercredi 16&nbsp;décembre, 14&nbsp;h – 16&nbsp;h.</li>
+      <li><strong>Initiation à la tricoteuse</strong> (5&nbsp;€, gratuit pour les adhérents)&nbsp;: fabriquez votre écharpe avec la machine à tricoter. Mercredi 9&nbsp;décembre, 14&nbsp;h – 16&nbsp;h.</li>
+      <li><strong>Hors les murs, à la Micro-Folie itinérante d'Allanche</strong> (gratuit)&nbsp;: gravure de tampons et observation de végétaux au microscope-kaléidoscope. Mercredi 9&nbsp;décembre, 14&nbsp;h – 16&nbsp;h, à l'ancien cinéma d'Allanche.</li>
+      <li><strong>Jeudi couture</strong>&nbsp;: apprenez à coudre, ou venez avec votre projet. Jeudi 10&nbsp;décembre, 14&nbsp;h – 16&nbsp;h.</li>
+      <li><strong>Atelier de sonorisation du «&nbsp;Collège noir&nbsp;»</strong> (gratuit, ouvert à tous)&nbsp;: suite de la création de la bande-son du dessin animé, avec l'école de musique intercommunale. Samedi 19&nbsp;décembre, 9&nbsp;h&nbsp;30 – 11&nbsp;h&nbsp;30, 4&nbsp;rue du Faubourg-Notre-Dame, à Murat.</li>
+    </ul>
+
+- date: "2026-10-30"
+  type: info
+  theme: eau
+  titre: "Eau potable : l'analyse du 30 septembre à Elgines"
+  resume: "Contrôle de l'Agence régionale de santé sur la commune, prélèvement du 30 septembre 2026 : eau de qualité sanitaire satisfaisante."
+  pdf: "2026-10-30-analyse-eau-elgines.pdf"
+  lien: "/vie-pratique/#eau"
+  lien_texte: "L'eau potable à Joursac"
+  texte: |
+    <p><strong>Conclusion sanitaire&nbsp;: «&nbsp;Eau de qualité sanitaire satisfaisante.&nbsp;»</strong></p>
+    <p>Agence régionale de santé Auvergne-Rhône-Alpes, délégation départementale du Cantal. Prélèvement n°&nbsp;00126424 du mercredi 30&nbsp;septembre&nbsp;2026 à 11&nbsp;h&nbsp;27, au point de surveillance d'Elgines (installation Elgines Joursac, syndicat de la Grangeoune). Analyse effectuée par Terana Cantal.</p>
+    <div class="tableau-defilant"><table>
+      <caption>Mesures de terrain</caption>
+      <thead><tr><th scope="col">Paramètre</th><th scope="col">Résultat</th><th scope="col">Limite ou référence de qualité</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Aspect, couleur, odeur, saveur (qualitatif)</th><td>0</td><td>–</td></tr>
+        <tr><th scope="row">Température de l'eau</th><td>18,8&nbsp;°C</td><td>25&nbsp;°C au plus</td></tr>
+        <tr><th scope="row">pH</th><td>7,6</td><td>de 6,5 à 9</td></tr>
+        <tr><th scope="row">Chlore libre</th><td>0,07&nbsp;mg/L</td><td>–</td></tr>
+        <tr><th scope="row">Chlore total</th><td>0,11&nbsp;mg/L</td><td>–</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tableau-defilant"><table>
+      <caption>Analyse en laboratoire</caption>
+      <thead><tr><th scope="col">Paramètre</th><th scope="col">Résultat</th><th scope="col">Limite ou référence de qualité</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Coloration</th><td>moins de 5&nbsp;mg(Pt)/L</td><td>15 au plus</td></tr>
+        <tr><th scope="row">Turbidité</th><td>1,2&nbsp;NFU</td><td>2 au plus</td></tr>
+        <tr><th scope="row">pH</th><td>7,8</td><td>de 6,5 à 9</td></tr>
+        <tr><th scope="row">Titre alcalimétrique</th><td>moins de 0,1&nbsp;°f</td><td>–</td></tr>
+        <tr><th scope="row">Titre alcalimétrique complet</th><td>8,5&nbsp;°f</td><td>–</td></tr>
+        <tr><th scope="row">Titre hydrotimétrique (dureté)</th><td>7,5&nbsp;°f</td><td>–</td></tr>
+        <tr><th scope="row">Chlorures</th><td>2,9&nbsp;mg/L</td><td>250 au plus</td></tr>
+        <tr><th scope="row">Conductivité à 25&nbsp;°C</th><td>200&nbsp;µS/cm</td><td>de 200 à 1&nbsp;100</td></tr>
+        <tr><th scope="row">Sulfates</th><td>2,4&nbsp;mg/L</td><td>250 au plus</td></tr>
+        <tr><th scope="row">Carbone organique total</th><td>0,74&nbsp;mg/L</td><td>2 au plus</td></tr>
+        <tr><th scope="row">Ammonium</th><td>moins de 0,01&nbsp;mg/L</td><td>0,10 au plus</td></tr>
+        <tr><th scope="row">Nitrates/50 + nitrites/3</th><td>0,14&nbsp;mg/L</td><td>1 au plus</td></tr>
+        <tr><th scope="row">Nitrates</th><td>7,0&nbsp;mg/L</td><td>50 au plus</td></tr>
+        <tr><th scope="row">Nitrites</th><td>moins de 0,01&nbsp;mg/L</td><td>0,50 au plus</td></tr>
+        <tr><th scope="row">Bactéries revivifiables à 22&nbsp;°C</th><td>7 par mL</td><td>–</td></tr>
+        <tr><th scope="row">Bactéries revivifiables à 36&nbsp;°C</th><td>46 par mL</td><td>–</td></tr>
+        <tr><th scope="row">Bactéries coliformes</th><td>moins de 1 pour 100&nbsp;mL</td><td>0</td></tr>
+        <tr><th scope="row">Bactéries et spores sulfito-réductrices</th><td>moins de 1 pour 100&nbsp;mL</td><td>0</td></tr>
+        <tr><th scope="row">Entérocoques</th><td>moins de 1 pour 100&nbsp;mL</td><td>0</td></tr>
+        <tr><th scope="row">Escherichia coli</th><td>moins de 1 pour 100&nbsp;mL</td><td>0</td></tr>
+      </tbody>
+    </table></div>
+
+- date: "2026-10-06"
+  type: info
+  theme: vie
+  titre: "Taxe foncière : dégrèvement après la sécheresse de l'été 2026"
+  resume: "Un dégrèvement d'office est accordé sur les propriétés non bâties touchées par des pertes de récoltes, sans démarche à faire. La liste des parcelles est consultable en mairie."
+  pdf: "2026-10-06-degrevement-taxe-fonciere.pdf"
+  texte: |
+    <p>Le Cantal a été touché, au cours de l'été 2026, par une période de canicule sans précédent, qui a affecté le rendement des productions agricoles. Après des échanges entre les services de l'État et la profession agricole, la direction départementale des Finances publiques (DDFiP) du Cantal a prononcé un dégrèvement d'office de la taxe foncière 2026 sur les propriétés non bâties, <strong>sans démarche individuelle</strong>. Son montant dépend du taux de perte constaté&nbsp;:</p>
+    <ul>
+      <li>terres&nbsp;: 45&nbsp;%&nbsp;;</li>
+      <li>prés, prairies naturelles, herbages et pâturages&nbsp;: 50&nbsp;%&nbsp;;</li>
+      <li>vergers, cultures fruitières d'arbres et d'arbustes&nbsp;: 40&nbsp;%&nbsp;;</li>
+      <li>vignes&nbsp;: 30&nbsp;%.</li>
+    </ul>
+    <p><strong>Avis aux contribuables, affiché par la mairie</strong> – Dégrèvement d'impôts directs, pour pertes de récoltes consécutives à la sécheresse&nbsp;: les listes de parcelles concernées par un dégrèvement de taxe foncière sur les propriétés non bâties (TFPNB) ainsi que le montant des dégrèvements ordonnancés peuvent être consultés en mairie à partir du 6&nbsp;octobre&nbsp;2026. À Joursac, le 6&nbsp;octobre&nbsp;2026, le maire, Jean Rongier.</p>
+
+- date: "2026-09-15"
+  type: info
+  theme: vie
+  titre: "Cyber Cantal : les permanences de septembre à décembre 2026"
+  resume: "Les dates du bus France Services du Conseil départemental à Dienne et à Saint-Poncy, de septembre à décembre 2026."
+  texte: |
+    <p><strong>Dienne</strong>, devant la mairie, de 10&nbsp;h à 12&nbsp;h&nbsp;30 et de 13&nbsp;h&nbsp;30 à 16&nbsp;h&nbsp;: 8&nbsp;septembre, 6&nbsp;octobre, 3&nbsp;novembre et 1<sup>er</sup>&nbsp;décembre&nbsp;2026.</p>
+    <p><strong>Saint-Poncy</strong>, près de la mairie, de 10&nbsp;h à 12&nbsp;h&nbsp;30 et de 13&nbsp;h&nbsp;30 à 16&nbsp;h&nbsp;: 22&nbsp;septembre, 20&nbsp;octobre, 17&nbsp;novembre et 15&nbsp;décembre&nbsp;2026.</p>
+    <p>Accompagnement dans les démarches administratives, aide informatique. Renseignements&nbsp;: <a href="tel:+33471465981">04&nbsp;71&nbsp;46&nbsp;59&nbsp;81</a>.</p>
+    <p>Les dates de 2027 sont dans l'avis du 18&nbsp;décembre, plus haut sur cette page.</p>
+
+- date: "2026-09-11"
+  type: info
+  theme: vie
+  titre: "Déchetteries : les horaires d'hiver"
+  resume: "Les déchetteries de Neussargues et de Massiac sont aux horaires d'hiver du 1er octobre au 30 mars."
+  lien: "/vie-pratique/#dechets"
+  lien_texte: "Déchets et déchetteries"
+  texte: |
+    <p>Passage aux horaires d'hiver à partir du 1<sup>er</sup>&nbsp;octobre.</p>
+    <p><strong>Neussargues, du 1<sup>er</sup>&nbsp;octobre au 30&nbsp;mars</strong>&nbsp;: du lundi au samedi, de 14&nbsp;h à 17&nbsp;h&nbsp;; le mercredi et le samedi, aussi de 9&nbsp;h à 12&nbsp;h.</p>
+    <p><strong>Massiac, du 1<sup>er</sup>&nbsp;octobre au 30&nbsp;mars</strong>&nbsp;: du lundi au samedi, de 13&nbsp;h&nbsp;30 à 17&nbsp;h&nbsp;30&nbsp;; le samedi, aussi de 9&nbsp;h à 12&nbsp;h.</p>
+
+- date: "2026-09-08"
+  type: info
+  theme: vie
+  titre: "Factures locales : payer autrement que par chèque"
+  resume: "Les Finances publiques souhaitent réduire fortement l'usage du chèque : prélèvement automatique, paiement en ligne et paiement de proximité peuvent le remplacer."
+  texte: |
+    <p>La direction générale des Finances publiques (DGFiP) souhaite réduire fortement l'utilisation du chèque&nbsp;: il s'agit de se rapprocher des usages de tous les jours, de simplifier la vie des usagers, de sécuriser les paiements et d'accélérer le recouvrement amiable.</p>
+    <p>Le chèque est de moins en moins utilisé, et c'est l'un des moyens de paiement les moins fiables&nbsp;:</p>
+    <ul>
+      <li>la disponibilité des fonds n'est pas vérifiée, d'où de possibles rejets&nbsp;;</li>
+      <li>un chèque peut être volé ou falsifié&nbsp;;</li>
+      <li>un chèque peut se perdre lors des différentes transmissions.</li>
+    </ul>
+    <p><strong>Payez autrement vos factures de cantine, de crèche, d'eau, d'hôpital…</strong></p>
+    <ul>
+      <li><strong>Le prélèvement automatique</strong>&nbsp;: renseignez-vous auprès de votre collectivité.</li>
+      <li><strong>Le paiement en ligne PayFiP</strong>&nbsp;: avec le prélèvement unique, le virement simplifié ou la carte bancaire, sur <a href="https://www.payfip.gouv.fr" rel="noopener">payfip.gouv.fr</a>.</li>
+      <li><strong>Le paiement de proximité</strong>&nbsp;: chez les buralistes et partenaires agréés, en espèces jusqu'à 300&nbsp;€ ou par carte bancaire.</li>
+    </ul>
+    <p>Plus d'informations sur <a href="https://www.impots.gouv.fr" rel="noopener">impots.gouv.fr</a> ou au <a href="tel:+33809401401">0&nbsp;809&nbsp;401&nbsp;401</a> (service gratuit, prix d'un appel).</p>
+
+- date: "2026-05-26"
+  type: info
+  theme: vie
+  titre: "Bientôt 16 ans ? Pensez au recensement"
+  resume: "Tous les Français âgés de 16 ans doivent se faire recenser, en mairie ou sur service-public.gouv.fr."
+  texte: |
+    <p><strong>Pour qui&nbsp;?</strong> Tous les Français âgés de 16&nbsp;ans&nbsp;: c'est une obligation légale.</p>
+    <p><strong>Pour quoi&nbsp;?</strong> Le recensement citoyen permet&nbsp;:</p>
+    <ul>
+      <li>l'inscription d'office sur les listes électorales&nbsp;;</li>
+      <li>la convocation à la journée défense et citoyenneté (JDC)&nbsp;;</li>
+      <li>de s'inscrire aux concours et aux examens&nbsp;;</li>
+      <li>de passer le permis de conduire.</li>
+    </ul>
+    <p><strong>Comment&nbsp;?</strong> Rendez-vous en mairie ou sur <a href="https://www.service-public.gouv.fr" rel="noopener">service-public.gouv.fr</a>.</p>
+    <p>Information du ministère des Armées et des Anciens combattants, direction du service national et de la jeunesse.</p>

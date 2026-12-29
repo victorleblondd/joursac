@@ -1,0 +1,188 @@
+---
+title: "Vie pratique"
+permalink: /vie-pratique/
+chapo: "Urgences et santé, eau potable, déchets, école, transport et fibre optique&nbsp;: les informations utiles au quotidien."
+description: "Vie pratique à Joursac : numéros d'urgence, pharmacie et gendarmerie de Neussargues, eau potable, déchets et déchetteries de Hautes Terres Communauté, école de Neussargues-Moissac et collège de Murat, transport à la demande et fibre optique."
+---
+{%- assign m = site.data.mairie -%}
+{%- assign s = site.data.secheresse -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#sante">Urgences et santé</a></li>
+    <li><a href="#eau">Eau potable</a></li>
+    {%- if s.actif %}
+    <li><a href="#secheresse">Sécheresse</a></li>
+    {%- endif %}
+    <li><a href="#dechets">Déchets</a></li>
+    <li><a href="#ecole">École et collège</a></li>
+    <li><a href="#transport">Transport</a></li>
+    <li><a href="#fibre">Fibre optique</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="sante" aria-labelledby="titre-sante">
+  <h2 id="titre-sante" class="titre-decore">Urgences et santé</h2>
+  <ul class="urgences" aria-label="Numéros d'urgence">
+    <li><a href="tel:112"><span class="urgence-numero">112</span><span>Appel d'urgence européen</span></a></li>
+    <li><a href="tel:15"><span class="urgence-numero">15</span><span>SAMU</span></a></li>
+    <li><a href="tel:18"><span class="urgence-numero">18</span><span>Pompiers</span></a></li>
+    <li><a href="tel:17"><span class="urgence-numero">17</span><span>Gendarmerie</span></a></li>
+  </ul>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>Pharmacie Honoré, à Neussargues</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>13 rue du Commerce, 15170 Neussargues-Moissac</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471205195">04 71 20 51 95</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au vendredi, 8&nbsp;h&nbsp;30 – 12&nbsp;h et 14&nbsp;h – 19&nbsp;h&nbsp;; le samedi, 8&nbsp;h&nbsp;30 – 12&nbsp;h</span></p>
+      </div>
+    </div>
+    <div class="panneau">
+      <h3>Gendarmerie de Neussargues</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="lieu" %}<span>9 rue de la Pinède, 15170 Neussargues-Moissac</span></p>
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471205020">04 71 20 50 20</a></p>
+      </div>
+      <p class="note">En cas d'urgence, appelez le 17.</p>
+    </div>
+    <div class="panneau">
+      <h3>Médecins et professionnels de santé</h3>
+      <p>Pour trouver un médecin, un infirmier ou un autre professionnel de santé près de chez vous, consultez l'<a href="https://annuairesante.ameli.fr/" rel="noopener">annuaire santé de l'Assurance maladie</a>.</p>
+      <p>La nuit, le week-end et les jours fériés, appelez le 15.</p>
+    </div>
+    <div class="panneau">
+      <h3>Autres numéros utiles</h3>
+      <ul class="liste-simple">
+        <li><a href="tel:3237"><strong>3237</strong></a>&nbsp;: pharmacie de garde</li>
+        <li><a href="tel:114"><strong>114</strong></a>&nbsp;: urgence par SMS, pour les personnes sourdes ou malentendantes</li>
+        <li><a href="tel:+33472116911"><strong>04 72 11 69 11</strong></a>&nbsp;: centre antipoison de Lyon</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="eau" aria-labelledby="titre-eau">
+  <h2 id="titre-eau" class="titre-decore">Eau potable</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La commune est membre du syndicat intercommunal des eaux de la Grangeoune, qui regroupe plusieurs communes du secteur pour l'alimentation en eau potable. L'Agence régionale de santé contrôle régulièrement la qualité de l'eau.</p>
+      <p><strong>Dernière analyse publiée&nbsp;:</strong> prélèvement du 30&nbsp;septembre&nbsp;2026 à Elgines, «&nbsp;eau de qualité sanitaire satisfaisante&nbsp;».</p>
+      <p><a class="lien-fleche" href="{{ '/infos-alertes/' | relative_url }}#2026-10-30-eau-potable-l-analyse-du-30-septembre-a-elgines">Les résultats de l'analyse{% include icone.html nom="fleche" %}</a></p>
+      <p>Une fuite sur le réseau, une coupure ou une eau trouble&nbsp;? Prévenez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>.</p>
+    </div>
+    <div class="panneau{% if s.actif %} panneau--alerte{% else %} panneau--info{% endif %}">
+      <h3>Sécheresse et usages de l'eau</h3>
+      {%- if s.actif %}
+      <p>Joursac est placée au <strong>{{ s.niveau_libelle }}</strong> sécheresse ({{ s.arrete }}).</p>
+      <p><a class="lien-fleche" href="#secheresse">Les mesures en vigueur{% include icone.html nom="fleche" %}</a></p>
+      {%- else %}
+      <p>Aucune restriction des usages de l'eau n'est en vigueur pour la commune. En période de sécheresse, le préfet peut limiter l'arrosage, le remplissage des piscines ou le lavage des véhicules&nbsp;: la mairie en informe les habitants.</p>
+      <p>Les mesures applicables à votre adresse&nbsp;: <a href="https://vigieau.gouv.fr/" rel="noopener"><strong>vigieau.gouv.fr</strong></a>, le site officiel de l'État.</p>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+{%- if s.actif %}
+<section class="bloc" id="secheresse" aria-labelledby="titre-secheresse">
+  <h2 id="titre-secheresse" class="titre-decore">Sécheresse&nbsp;: restrictions des usages de l'eau</h2>
+  <div class="panneau panneau--alerte">
+    <p class="mise-en-avant">Joursac est placée au {{ s.niveau_libelle }} sécheresse ({{ s.arrete }}).</p>
+    <p>Les restrictions peuvent évoluer. Toutes les mesures qui s'appliquent à votre adresse sont détaillées sur <a href="https://vigieau.gouv.fr/" rel="noopener">vigieau.gouv.fr</a>, le site officiel de l'État. Plus d'informations sur <a href="https://www.cantal.gouv.fr" rel="noopener">cantal.gouv.fr</a>.</p>
+  </div>
+</section>
+{%- endif %}
+
+<section class="bloc" id="dechets" aria-labelledby="titre-dechets">
+  <h2 id="titre-dechets" class="titre-decore">Déchets</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La collecte des déchets ménagers relève de Hautes Terres Communauté. Les ordures ménagères se déposent, en sacs fermés, dans les bacs verts répartis sur le territoire&nbsp;; le verre et les emballages vont dans les conteneurs de tri présents dans chaque commune.</p>
+      <p>Encombrants, déchets verts, cartons bruns, appareils électriques, gravats en petite quantité&nbsp;: direction la déchetterie. Le Pass Déchetterie y est obligatoire. C'est un QR&nbsp;code gratuit pour les habitants du territoire&nbsp;: l'inscription se fait en ligne, avec un justificatif de domicile de moins de six mois, et le QR&nbsp;code peut être imprimé gratuitement à France Services.</p>
+      <p><a class="lien-fleche" href="https://www.hautesterres.fr/vivre-et-habiter/gerer-et-reduire-ses-dechets/dechetteries/" rel="noopener">Les déchetteries et le Pass Déchetterie sur hautesterres.fr{% include icone.html nom="externe" %}</a></p>
+      <h3>Service des déchets de Hautes Terres Communauté</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471202262">04 71 20 22 62</a></p>
+      </div>
+    </div>
+    <div class="pile">
+      <div class="panneau">
+        <h3>Déchetterie de Neussargues</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>Route d'Allanche (RD&nbsp;679), accès depuis la RN&nbsp;122</span></p>
+          <p>{% include icone.html nom="horloge" %}<span><strong>L'hiver</strong> (1<sup>er</sup>&nbsp;octobre – 30&nbsp;mars)&nbsp;: du lundi au samedi, 14&nbsp;h – 17&nbsp;h, et le mercredi et le samedi, 9&nbsp;h – 12&nbsp;h.<br><strong>L'été</strong>&nbsp;: du lundi au samedi, 14&nbsp;h – 18&nbsp;h&nbsp;30, et le mercredi et le samedi, 9&nbsp;h – 12&nbsp;h.</span></p>
+        </div>
+      </div>
+      <div class="panneau">
+        <h3>Déchetterie de Massiac</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>Rue Jacques-Chaban-Delmas</span></p>
+          <p>{% include icone.html nom="horloge" %}<span><strong>L'hiver</strong> (1<sup>er</sup>&nbsp;octobre – 30&nbsp;mars)&nbsp;: du lundi au samedi, 13&nbsp;h&nbsp;30 – 17&nbsp;h&nbsp;30, et le samedi, 9&nbsp;h – 12&nbsp;h.<br><strong>L'été</strong>&nbsp;: du lundi au samedi, 13&nbsp;h&nbsp;30 – 18&nbsp;h&nbsp;30, et le samedi, 9&nbsp;h – 12&nbsp;h.</span></p>
+        </div>
+      </div>
+      <p class="note">Les deux déchetteries sont fermées le dimanche et les jours fériés.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="ecole" aria-labelledby="titre-ecole">
+  <h2 id="titre-ecole" class="titre-decore">École et collège</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La commune n'a pas d'école. À Neussargues-Moissac, la commune voisine, l'école publique accueille les enfants en maternelle et en élémentaire, avec un service de restauration. Murat a un collège public.</p>
+      <p>Pour une inscription, renseignez-vous auprès de la mairie, qui vous indiquera l'école et le collège de rattachement de votre enfant.</p>
+    </div>
+    <div class="pile">
+      <div class="panneau">
+        <h3>École publique de Neussargues-Moissac</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>6 rue des Écoles<br>15170 Neussargues-Moissac</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471205629">04 71 20 56 29</a></p>
+        </div>
+      </div>
+      <div class="panneau">
+        <h3>Collège Georges-Pompidou</h3>
+        <div class="coordonnees">
+          <p>{% include icone.html nom="lieu" %}<span>6 avenue d'Olonne-sur-Mer<br>15300 Murat</span></p>
+          <p>{% include icone.html nom="telephone" %}<a href="tel:+33471203600">04 71 20 36 00</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="transport" aria-labelledby="titre-transport">
+  <h2 id="titre-transport" class="titre-decore">Transport</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <h3>Le transport à la demande</h3>
+      <p>Hautes Terres Communauté propose un service de transport à la demande, du lundi au vendredi (sauf les jours fériés), vers les bourgs-centres du territoire. Il est ouvert aux habitants, aux résidents saisonniers et aux visiteurs, après une inscription auprès du service. Renseignez-vous auprès du service de réservation pour les trajets au départ de Joursac.</p>
+      <p>Les trajets se réservent entre un mois et 48&nbsp;heures à l'avance (le vendredi midi au plus tard pour un trajet le lundi ou le mardi). Les enfants de moins de 12&nbsp;ans voyagent gratuitement.</p>
+      <p><a class="lien-fleche" href="https://www.hautesterres.fr/vivre-et-habiter/se-deplacer/tad/" rel="noopener">Le transport à la demande sur hautesterres.fr{% include icone.html nom="externe" %}</a></p>
+      <h3>Le train et les cars</h3>
+      <p>La gare de Neussargues est sur la ligne de Clermont-Ferrand à Aurillac. Les horaires des trains régionaux et des cars sont sur le site de la Région, <a href="https://www.laregionvoustransporte.fr" rel="noopener">laregionvoustransporte.fr</a>.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Réserver un transport à la demande</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:+33471640657">04 71 64 06 57</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:tad@hautesterres.fr">tad@<wbr>hautesterres.fr</a></p>
+        <p>{% include icone.html nom="horloge" %}<span>Du lundi au vendredi, 9&nbsp;h – 12&nbsp;h, sauf le jeudi</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="fibre" aria-labelledby="titre-fibre">
+  <h2 id="titre-fibre" class="titre-decore">Fibre optique</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>Le réseau public de fibre optique d'Auvergne Très Haut Débit, porté par la Région Auvergne-Rhône-Alpes, dessert le Cantal. Pour savoir si votre logement peut être raccordé, consultez la carte de la fibre, puis contactez l'opérateur de votre choix&nbsp;: il s'occupe des démarches.</p>
+      <p><a class="lien-fleche" href="https://www.auvergne-numerique.fr/carte-fibre-v2/" rel="noopener">La carte de la fibre d'Auvergne Numérique{% include icone.html nom="externe" %}</a></p>
+    </div>
+    <div class="panneau panneau--accent">
+      <h3>Adresse refusée par l'opérateur&nbsp;?</h3>
+      <p>Sur la carte de la fibre, repérez votre maison, cliquez sur son point, puis sur «&nbsp;+&nbsp;infos&nbsp;», et notez la référence qui commence par <strong>IMB/</strong>&nbsp;: donnez-la à l'opérateur, en précisant que l'adresse enregistrée est inexacte.</p>
+    </div>
+  </div>
+</section>
