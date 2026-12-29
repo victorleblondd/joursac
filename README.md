@@ -16,7 +16,7 @@ Aucune installation n'est nécessaire.
 
 - Les informations publiées par la mairie (relevées le 29 décembre 2026) : avis, affichage légal, coordonnées et horaires ; l'annuaire de l'administration Service-Public (fiche modifiée le 26 octobre 2026).
 - Le Répertoire national des élus (version du 20 novembre 2026) : le conseil municipal élu le 15 mars 2026 et le délégué au conseil communautaire ; la base nationale des intercommunalités (Banatic) : les groupements dont la commune est membre.
-- L'Insee (population municipale 2025, répertoire Sirene pour les associations), l'API Découpage administratif (superficie, communes voisines), l'IGN (altitude du bourg), OpenStreetMap (hameaux) et Wikipédia (altitudes extrêmes, nom occitan).
+- L'Insee (population municipale 2025), le Journal officiel et le répertoire Sirene (associations), l'API Découpage administratif (superficie, communes voisines), l'IGN (altitude du bourg), OpenStreetMap (hameaux) et Wikipédia (altitudes extrêmes, nom occitan).
 - La base Mérimée du ministère de la Culture (château de Mardogne PA00093521, dolmen de Recoules PA00093522, porte de la chapelle PA00093523, église Saint-Étienne PA00093763) et la Fondation du patrimoine (église de Recoules).
 - Déribier du Châtelet, *Dictionnaire statistique du département du Cantal*, 1824, p. 133-134 ; Émile Amé, *Dictionnaire topographique du département du Cantal*, 1897, p. 259 ; Pierre Marty, « Flore miocène de Joursac (Cantal) », *Revue de la Haute-Auvergne*, 1903 ; les musées d'Aurillac.
 - L'office de tourisme Hautes Terres Tourisme (village, boucle de la tour de Mardogne, La Barajade, GAEC Chèvrerie Maury, bureaux) et le site de la Fromagerie de la Brugerve.
@@ -28,7 +28,8 @@ Aucune installation n'est nécessaire.
 - **Orthographe des noms des élus** : le Répertoire national des élus les donne sans accents (par exemple Pelissier ou Pélissier).
 - **Plan de financement de l'église de Recoules** : le document porte à la fois « HT » et « TTC » ; le site donne le total de 153 717 € sans préciser.
 - **Église de Recoules** : Sainte-Marie-Madeleine d'après la Fondation du patrimoine, Saint-Joseph d'après OpenStreetMap ; avancement des travaux.
-- Les associations actives (répertoire Sirene), les jours de vente des producteurs, la location La Barajade, l'école et le collège de rattachement.
+- **Associations actives** : le site cite les trois associations sans dissolution connue et encore au répertoire Sirene (Les Chaumettes en fête, Les Amis de l'église de Recoules, l'ACCA). Le comité des fêtes n'y figure pas : sa dissolution est parue au Journal officiel du 26 octobre 2021. À demander : un nouveau comité, Saint-Étienne de Joursac (patrimoine, 1998), le Club de Mardogne (1982), l'association des ayants droit et habitants de Recoules (2014).
+- Les jours de vente des producteurs, la location La Barajade, l'école et le collège de rattachement.
 
 ## Ajouter un avis « Infos & Alertes »
 
@@ -124,6 +125,6 @@ GitHub crée alors la Release correspondante (`.github/workflows/publier-version
 
 - Photographies de la tour de Mardogne : Olivier1105, Wikimedia Commons ([vue générale](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Mardogne_vue_g%C3%A9n%C3%A9rale.JPG), [vue rapprochée](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Mardogne_vue_rapproch%C3%A9e.JPG)), licence CC BY-SA 3.0, images réduites.
 - Photographie de la mairie : Pymouss, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joursac_-_mairie_20200809.jpg), licence CC BY-SA 4.0, image réduite.
-- Photographie du dolmen de Recoules : Olivier1105, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolmen_de_Recoules.JPG), licence CC BY-SA 3.0, image réduite.
+- Photographie du dolmen de Recoules : Olivier1105, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolmen_de_Recoules.JPG), licence CC BY-SA 3.0, image réduite et, sur l'accueil, recadrée.
 - Photographie de l'église Saint-Étienne : Olivier1105, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joursac_Fa%C3%A7ade_de_l%27%C3%A9glise_Saint-Etienne.JPG), licence CC BY-SA 3.0, image recadrée et réduite.
 - Blason du Cantal : dessin de Gretaz et contributeurs (Wikimedia Commons), licence CC BY-SA 3.0, image adaptée.

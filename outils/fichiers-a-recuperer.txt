@@ -17,8 +17,8 @@ https://upload.wikimedia.org/wikipedia/commons/d/dd/Ch%C3%A2teau_de_Mardogne_vue
 # Accueil : la mairie (Pymouss, CC BY-SA 4.0)
 https://upload.wikimedia.org/wikipedia/commons/0/0b/Joursac_-_mairie_20200809.jpg  assets/images/mairie-de-joursac.jpg  1600
 
-# Accueil et page Découvrir : le dolmen de Recoules (Olivier1105, CC BY-SA 3.0)
-https://upload.wikimedia.org/wikipedia/commons/b/b5/Dolmen_de_Recoules.JPG  assets/images/dolmen-de-recoules.jpg  1600
+# Accueil (recadré en bas) et page Découvrir : le dolmen de Recoules (Olivier1105, CC BY-SA 3.0)
+https://upload.wikimedia.org/wikipedia/commons/b/b5/Dolmen_de_Recoules.JPG  assets/images/dolmen-de-recoules.jpg  1600  18
 https://upload.wikimedia.org/wikipedia/commons/b/b5/Dolmen_de_Recoules.JPG  assets/images/dolmen-de-recoules-800.jpg  800
 
 # Page Découvrir : la tour de Mardogne, vue rapprochée (Olivier1105, CC BY-SA 3.0)

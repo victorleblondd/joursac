@@ -1,6 +1,6 @@
 /* =====================================================================
    Joursac — feuille de style du site de la commune
-   Couleurs : le prune du basalte de la tour de Mardogne et l'orangé des lichens.
+   Couleurs : le prune des pierres sombres de la tour de Mardogne et l'orangé des lichens.
    Contrastes vérifiés (texte au moins 4,5:1, focus au moins 3:1), en mode clair et en mode sombre.
    ===================================================================== */
 
@@ -200,7 +200,7 @@ time { font-variant-numeric: tabular-nums; }
   .navigation li:first-child a { padding-left: 4px; }
   .navigation a { padding: 13px 4px; border-bottom: 1px solid var(--ligne); box-shadow: none; }
   .navigation li:last-child a { border-bottom: 0; }
-  .navigation a:hover, .navigation a[aria-current] { box-shadow: inset 4px 0 0 var(--accent); padding-left: 14px; }
+  .navigation li a:hover, .navigation li a[aria-current], .navigation li:first-child a:hover, .navigation li:first-child a[aria-current] { box-shadow: inset 4px 0 0 var(--accent); padding-left: 14px; }
   .logo-entete { height: 60px; }
 }
 @media (max-width: 520px) {
@@ -236,19 +236,29 @@ time { font-variant-numeric: tabular-nums; }
 .heros::before {
   content: ""; z-index: -1;
   background:
-    linear-gradient(90deg, rgba(26, 16, 29, .88) 0%, rgba(26, 16, 29, .66) 42%, rgba(26, 16, 29, .14) 80%),
-    linear-gradient(0deg, rgba(26, 16, 29, .60) 0%, rgba(26, 16, 29, 0) 45%);
+    linear-gradient(90deg, rgba(26, 16, 29, .80) 0%, rgba(26, 16, 29, .54) 30%, rgba(26, 16, 29, .30) 50%, rgba(26, 16, 29, 0) 76%),
+    linear-gradient(0deg, rgba(26, 16, 29, .66) 0%, rgba(26, 16, 29, 0) 62%);
 }
-/* Tablettes : le titre occupe presque toute la largeur, le voile est renforcé pour garder le contraste */
+/* Chaque photo a son cadrage et, si besoin, un voile de plus (--voile) sous le texte */
+.heros-diapo {
+  background: var(--voile, linear-gradient(transparent, transparent)), var(--photo, none) center 42% / cover no-repeat;
+  opacity: 0; transition: opacity 1.2s ease-in-out;
+}
+.heros-diapo--active { opacity: 1; }
+.heros-diapo--mardogne { background-position: center 6%; --voile: radial-gradient(54% 40% at 24% 58%, rgba(26, 16, 29, .40) 0%, rgba(26, 16, 29, .36) 62%, rgba(26, 16, 29, 0) 100%); }
+.heros-diapo--mairie { background-position: center 22%; --voile: linear-gradient(90deg, rgba(26, 16, 29, .30) 0%, rgba(26, 16, 29, .42) 38%, rgba(26, 16, 29, .30) 52%, rgba(26, 16, 29, 0) 64%); }
+.heros-diapo--dolmen { background-position: center 40%; --voile: linear-gradient(90deg, rgba(26, 16, 29, .20) 0%, rgba(26, 16, 29, .30) 40%, rgba(26, 16, 29, 0) 70%); }
+/* Grands écrans : la tour est décalée vers la droite, à côté du titre */
+@media (min-width: 1400px) { .heros-diapo--mardogne { background-size: auto, 118% auto; background-position: 0 0, 0 8%; } }
+/* Tablettes : le texte occupe presque toute la largeur, le voile est renforcé pour garder le contraste */
 @media (min-width: 701px) and (max-width: 1179px) {
   .heros::before {
     background:
-      linear-gradient(90deg, rgba(26, 16, 29, .88) 0%, rgba(26, 16, 29, .76) 55%, rgba(26, 16, 29, .38) 100%),
-      linear-gradient(0deg, rgba(26, 16, 29, .60) 0%, rgba(26, 16, 29, 0) 45%);
+      linear-gradient(90deg, rgba(26, 16, 29, .82) 0%, rgba(26, 16, 29, .56) 40%, rgba(26, 16, 29, .34) 75%, rgba(26, 16, 29, .10) 100%),
+      linear-gradient(0deg, rgba(26, 16, 29, .72) 0%, rgba(26, 16, 29, 0) 70%);
   }
+  .heros-diapo--mardogne { background-size: auto, 150% auto; background-position: 0 0, 22% 10%; --voile: radial-gradient(80% 45% at 28% 48%, rgba(26, 16, 29, .34) 0%, rgba(26, 16, 29, .30) 65%, rgba(26, 16, 29, 0) 100%); }
 }
-.heros-diapo { background: var(--photo, none) center 42% / cover no-repeat; opacity: 0; transition: opacity 1.2s ease-in-out; }
-.heros-diapo--active { opacity: 1; }
 .heros > .conteneur { width: 100%; }
 .heros-contenu { padding-block: 56px 116px; max-width: 760px; }
 .heros h1 { font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem); line-height: 1.05; margin-bottom: .35em; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .25); }
@@ -279,8 +289,15 @@ time { font-variant-numeric: tabular-nums; }
 .heros-point[aria-current="true"]::before { background: #fff; }
 @media (prefers-reduced-motion: reduce) { .heros-diapo { transition-duration: .2s; } }
 @media (max-width: 700px) {
-  .heros::before { background: linear-gradient(0deg, rgba(26, 16, 29, .94) 0%, rgba(26, 16, 29, .64) 55%, rgba(26, 16, 29, .12) 100%); }
-  .heros-contenu { padding-block: 150px 96px; }
+  .heros::before {
+    background:
+      linear-gradient(90deg, rgba(26, 16, 29, .62) 0%, rgba(26, 16, 29, 0) 62%),
+      linear-gradient(0deg, rgba(26, 16, 29, .94) 0%, rgba(26, 16, 29, .72) 48%, rgba(26, 16, 29, .10) 84%);
+  }
+  .heros-diapo--mardogne { background-position: 13% 0; --voile: linear-gradient(transparent, transparent); }
+  .heros-diapo--mairie { background-position: 54% center; --voile: linear-gradient(transparent, transparent); }
+  .heros-diapo--dolmen { background-position: 40% center; --voile: linear-gradient(transparent, transparent); }
+  .heros-contenu { padding-block: 190px 96px; }
   .heros h1 { font-size: clamp(1.7rem, 7.4vw, 2.2rem); }
   .heros-chiffres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 20px; }
   .heros-chiffres li { padding: 8px 10px; }
@@ -341,6 +358,7 @@ time { font-variant-numeric: tabular-nums; }
 .carte-article h3 a { color: var(--encre); text-decoration: none; }
 .carte-article:hover h3 a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; }
 .carte-article p { color: var(--encre-2); font-size: .97rem; }
+.carte-article .surtitre { color: var(--touche); font-size: .78rem; }
 .carte-date { margin: auto 0 0 !important; padding-top: 6px; font-size: .86rem !important; color: var(--encre-3) !important; font-weight: 600; }
 .lien-etendu::after { content: ""; position: absolute; inset: 0; border-radius: var(--rayon); }
 .lien-etendu:focus-visible { outline: none; }
@@ -415,7 +433,7 @@ time { font-variant-numeric: tabular-nums; }
   border-radius: 12px; padding: 14px 20px 14px 18px; box-shadow: var(--ombre);
 }
 .acte--arrete-municipal, .acte--arrete-prefectoral { border-left-color: var(--accent); }
-.acte .avis-titre { font-size: 1.05rem; margin: 8px 0 0; }
+.acte .avis-titre { font-size: 1.1rem; margin: 10px 0 6px; }
 .acte .avis-titre a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .acte:hover { border-color: var(--accent); }
 .format { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; font-weight: 800; letter-spacing: .06em; color: var(--alerte); }
@@ -520,7 +538,7 @@ dl.horaires .mention-jour { display: block; font-size: .85em; font-weight: 400; 
 .urgences a:hover { box-shadow: inset 0 0 0 2px var(--alerte); }
 .urgence-numero { font-family: var(--police-titre); font-size: 1.9rem; font-weight: 700; color: var(--alerte); min-width: 2.4ch; font-variant-numeric: tabular-nums; }
 @media (max-width: 760px) { .urgences { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.urgences a > span:last-child { min-width: 0; }
+.urgences a > span:last-child { min-width: 0; white-space: normal; }
 /* Très petits écrans : le numéro au-dessus du libellé, pour que « Gendarmerie » tienne à 320 px */
 @media (max-width: 400px) { .urgences a { flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 14px; } }
 
@@ -536,6 +554,7 @@ dl.horaires .mention-jour { display: block; font-size: .85em; font-weight: 400; 
 .carte-elu .fonction { margin: 0; font-size: .8rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--touche); }
 .carte-elu .nom { margin: 0; font-family: var(--police-titre); font-size: 1.5rem; font-weight: 700; color: var(--accent); line-height: 1.15; }
 .carte-elu .mandat { margin: 0; font-size: .92rem; color: var(--encre-3); }
+.liste-noms + .note { margin-top: 16px; }
 .carte-elu .permanence { margin: 4px 0 0; color: var(--encre-2); }
 .liste-noms { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 28px; }
 .liste-noms li { margin: 0; padding: 9px 0; border-bottom: 1px solid var(--ligne); break-inside: avoid; font-weight: 600; }

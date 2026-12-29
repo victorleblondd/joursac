@@ -3,7 +3,7 @@ layout: default
 title: Accueil
 permalink: /
 classe_corps: page-accueil
-description: "Joursac (Cantal), village de la vallée de l'Alagnon veillé par la tour de Mardogne, dans le Parc naturel régional des Volcans d'Auvergne : infos et alertes de la mairie, horaires, conseil municipal, vie pratique, vie locale et patrimoine."
+description: "Joursac (Cantal), village de la vallée de l'Alagnon et sa tour médiévale de Mardogne, dans le Parc naturel régional des Volcans d'Auvergne : infos et alertes de la mairie, horaires, conseil municipal, vie pratique, vie locale et patrimoine."
 ---
 {%- assign m = site.data.mairie -%}
 {%- include bandeau-annonce.html -%}
@@ -33,7 +33,7 @@ description: "Joursac (Cantal), village de la vallée de l'Alagnon veillé par l
   <div class="conteneur">
     <div class="heros-contenu">
       <h1 id="titre-accueil">Bienvenue à <span class="nom-commune">Joursac</span></h1>
-      <p>Un village de la vallée de l'Alagnon, veillé par la tour de Mardogne, dans le Parc naturel régional des Volcans d'Auvergne.</p>
+      <p>Un village de la vallée de l'Alagnon et sa tour médiévale de Mardogne, dans le Parc naturel régional des Volcans d'Auvergne.</p>
       <ul class="heros-chiffres" aria-label="Joursac en chiffres">
         <li><span class="heros-chiffre">165</span><span>habitants</span></li>
         <li><span class="heros-chiffre">861&nbsp;m</span><span>altitude du bourg</span></li>
@@ -169,6 +169,6 @@ description: "Joursac (Cantal), village de la vallée de l'Alagnon veillé par l
       </div>
       {%- endfor %}
     </div>
-    <p class="note">Pour joindre un élu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
+    <p class="note bloc-suite">Pour joindre un élu, contactez la mairie au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a>.</p>
   </div>
 </section>
